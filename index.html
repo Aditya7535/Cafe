@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cafe Delight | Taste the Moment</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+        integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">CAFE DELIGHT</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="cart-icon" id="cart-btn">
+            <i class="fas fa-shopping-bag"></i>
+            <div class="cart-badge" id="cart-count">0</div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <h1>Taste the Moment</h1>
+        <p>Experience the finest blend of coffee and artisanal pastries in a warm, inviting atmosphere.</p>
+        <a href="#menu" class="btn">Order Now</a>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+        <div class="section-title">Our Story</div>
+        <div class="about-grid">
+            <div class="about-img">
+                <img src="assets/coffee.png" alt="Latte Art">
+            </div>
+            <div class="about-text">
+                <h3>Crafted with Love</h3>
+                <p>At Cafe Delight, we believe that coffee is more than just a beverage—it's an experience. We source
+                    the finest beans from sustainable farms and roast them to perfection.</p>
+                <p>Paired with our freshly baked pastries, every visit is a journey of flavor. Whether you're here to
+                    work, relax, or catch up with friends, we have the perfect spot for you.</p>
+                <a href="#menu" style="color: var(--accent-color); text-decoration: none; font-weight: 600;">View Menu
+                    &rarr;</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="section" id="menu">
+        <div class="section-title">Our Menu</div>
+
+        <div class="menu-filters">
+            <button class="filter-btn active" data-category="all">All</button>
+            <button class="filter-btn" data-category="fries">Fries</button>
+            <button class="filter-btn" data-category="sandwich">Sandwich</button>
+            <button class="filter-btn" data-category="maggie">Maggie</button>
+            <button class="filter-btn" data-category="bites">Bites</button>
+            <button class="filter-btn" data-category="combo">Combos</button>
+        </div>
+
+        <div class="menu-grid" id="menu-container">
+            <!-- Menu items injected by JS -->
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <h3>CAFE DELIGHT</h3>
+        <p>123 Coffee Street, Flavor Town</p>
+        <div class="socials">
+            <span><i class="fab fa-instagram"></i></span>
+            <span><i class="fab fa-facebook"></i></span>
+            <span><i class="fab fa-twitter"></i></span>
+        </div>
+        <p>&copy; 2024 Cafe Delight. All rights reserved.</p>
+    </footer>
+
+    <!-- Cart Overlay -->
+    <div class="cart-overlay" id="cart-overlay">
+        <div class="cart-modal">
+            <div class="cart-header">
+                <h2>Your Cart</h2>
+                <button class="close-cart" id="close-cart"><i class="fas fa-times"></i></button>
+            </div>
+
+            <div class="cart-items" id="cart-items">
+                <!-- Cart items injected by JS -->
+                <div style="text-align:center; margin-top: 2rem; color: #888;">Your cart is empty</div>
+            </div>
+
+            <div class="cart-footer">
+                <div class="total-price">
+                    <span>Total:</span>
+                    <span id="cart-total">₹0.00</span>
+                </div>
+                <button class="checkout-btn" onclick="alert('Order placed successfully! Thank you.')">Checkout</button>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="app.js"></script>
+</body>
+
+</html>
